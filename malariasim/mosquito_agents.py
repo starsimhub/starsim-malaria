@@ -58,7 +58,7 @@ class MosquitoAgents(ss.Module):
         val = getattr(val, 'raw', val)
         if isinstance(val, ss.Duration):
             return val.days
-        if isinstance(val, ss.time.TimePar):
+        if isinstance(val, ss.TimePar):
             return val.to('day').value
         return float(val)
 
